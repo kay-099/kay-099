@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Software Engineering Banner"/>
+  <img src="./assets/banner.jpg" width="100%" alt="Software Engineering Banner"/>
 </div>
 
 <h1 align="center">Hi 👋, I'm Kabungo Mwanza</h1>
