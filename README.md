@@ -37,7 +37,7 @@ My philosophy is simple:
 **Understand the problem. Design the solution. Build it properly.**
 
 ---
-<
+<h2 align="center">Tech stack</h2>
 
 <table align="center">
   <tr>
@@ -62,8 +62,7 @@ My philosophy is simple:
 
 ---
 
-## Connect With Me
-
+<h2 align="center">Connect With Me</h2>
 <p align="center">
   <a href="https://github.com/kay-099">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
