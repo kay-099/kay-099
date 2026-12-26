@@ -17,6 +17,7 @@
 </p>
 
 ---
+## About me
 
 I'm a Software Engineering graduate from Zambia passionate about designing, developing and maintaining practical software solutions.
 
@@ -37,7 +38,7 @@ My philosophy is simple:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <table align="center">
   <tr>
@@ -62,7 +63,7 @@ My philosophy is simple:
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://github.com/kay-099">
