@@ -1,5 +1,5 @@
 <!-- BANNER -->
-<h1 align="center">Hi 👋, I'm Kabungo Mwanza</h1>
+<h1 align="center">Hello, I'm Kabungo Mwanza</h1>
 
 <h3 align="center">
   Software Engineer | Backend Developer | Web & Mobile Developer
