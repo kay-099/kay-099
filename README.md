@@ -77,14 +77,6 @@ My philosophy is simple:
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kay-099&theme=react-dark&hide_border=true&area=true" width="100%"/>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
