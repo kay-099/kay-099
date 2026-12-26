@@ -64,19 +64,6 @@ My philosophy is simple:
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kay-099&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kay-099&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kay-099&layout=compact&theme=transparent&hide_border=true" />
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
