@@ -17,7 +17,7 @@
 </p>
 
 ---
-## About me
+<h2 align="center">About me</h2>
 
 I'm a Software Engineering graduate from Zambia passionate about designing, developing and maintaining practical software solutions.
 
@@ -37,8 +37,7 @@ My philosophy is simple:
 **Understand the problem. Design the solution. Build it properly.**
 
 ---
-
-## Tech Stack
+<
 
 <table align="center">
   <tr>
