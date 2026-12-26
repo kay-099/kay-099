@@ -18,8 +18,6 @@
 
 ---
 
-## 🚀 About Me
-
 I'm a Software Engineering graduate from Zambia passionate about designing, developing and maintaining practical software solutions.
 
 My technical interests span multiple areas of software development:
