@@ -1,8 +1,4 @@
 <!-- BANNER -->
-<div align="center">
-  <img src="./assets/banner.jpg" width="100%" alt="Software Engineering Banner"/>
-</div>
-
 <h1 align="center">Hi 👋, I'm Kabungo Mwanza</h1>
 
 <h3 align="center">
@@ -45,48 +41,26 @@ My philosophy is simple:
 
 ## 🛠️ Tech Stack
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,dart,js,ts" />
-</p>
-
-### Frameworks & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,django,fastapi,flutter,react" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
-</p>
-
-### Tools & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,docker,linux,aws,vscode" />
-</p>
-
----
-
-## 💻 Featured Projects
-
-### 1. gcommit
-
-**Interactive Layer-Based Git Commit CLI**
-
-A lightweight Bash utility designed to improve Git workflows through selective staging, architectural layer scoping and Conventional Commit formatting.
-
-- Interactive terminal navigation.
-- Selective file staging.
-- Clean Architecture layer-based commits.
-- Automatic rollback and error handling.
-
-**Technologies:** Bash, Git, Linux.
-
-[View Repository →](https://github.com/kay-099/gcommit)
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <strong>Languages</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=java,python,dart,js,ts,bash" />
+    </td>
+    <td align="center" width="25%">
+      <strong>Frameworks</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=spring,django,fastapi,flutter,react" />
+    </td>
+    <td align="center" width="25%">
+      <strong>Databases</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
+    </td>
+    <td align="center" width="25%">
+      <strong>Tools & Infrastructure</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,docker,linux,aws,vscode" />
+    </td>
+  </tr>
+</table>
 
 ---
 
